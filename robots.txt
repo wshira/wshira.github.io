@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://wshira.github.io/sitemap.xml
